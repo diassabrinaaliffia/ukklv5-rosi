@@ -1,0 +1,121 @@
+/* ========= GLOBAL ========= */
+body {
+    font-family: Arial, sans-serif;
+    background-color: #181818;
+    color: #f7f7c92d; /* teks default kuning */
+    margin: 0;
+    padding: 0;
+}
+
+/* CONTAINER CENTER */
+div {
+    max-width: 600px;
+    margin: 50px auto;
+    background-color: #222;
+    padding: 30px 40px;
+    border-radius: 12px;
+    box-shadow: 0 0 20px rgba(0,0,0,0.6),
+                0 0 6px #f7c92d33;
+}
+
+/* JUDUL */
+h2 {
+    color: #f7c92d;
+    text-align: center;
+    margin-bottom: 15px;
+    font-size: 24px;
+}
+
+/* PARAGRAF INFO */
+p {
+    color: #f7c92d;
+    text-align: center;
+    margin-bottom: 25px;
+    font-size: 16px;
+}
+
+/* FORM */
+form {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+/* LABEL */
+label {
+    color: #f7c92d;
+    font-weight: bold;
+    margin-bottom: 5px;
+}
+
+/* INPUT & TEXTAREA */
+input[type="text"],
+input[type="number"],
+textarea {
+    padding: 10px;
+    border-radius: 6px;
+    border: 1.5px solid #f7c92d;
+    background-color: #111;
+    color: #f7c92d;
+    font-size: 15px;
+    width: 100%;
+    box-sizing: border-box;
+}
+
+input[type="text"]:focus,
+input[type="number"]:focus,
+textarea:focus {
+    outline: none;
+    border-color: #f7c92d;
+    box-shadow: 0 0 5px #f7c92d55;
+}
+
+/* TEXTAREA */
+textarea {
+    resize: vertical;
+    min-height: 80px;
+}
+
+/* BUTTON DAN LINK */
+button, a {
+    font-weight: bold;
+    padding: 10px 20px;
+    border-radius: 8px;
+    text-decoration: none;
+    transition: 0.25s;
+    cursor: pointer;
+}
+
+/* TOMBOL SIMPAN */
+button {
+    background-color: #f7c92d;
+    color: #111;
+    border: none;
+}
+
+button:hover {
+    background-color: #111;
+    color: #f7c92d;
+    transform: scale(1.05);
+}
+
+/* LINK BATAL */
+a {
+    background-color: #111;
+    color: #f7c92d;
+    border: 1.5px solid #f7c92d;
+    text-align: center;
+}
+
+a:hover {
+    background-color: #f7c92d;
+    color: #111;
+}
+
+/* FLEX CONTAINER BUTTON & LINK */
+form > div {
+    display: flex;
+    gap: 15px;
+    justify-content: center;
+    margin-top: 10px;
+}
